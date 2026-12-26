@@ -1,0 +1,16 @@
+[package]
+name = "sprint"
+version = "0.1.0"
+edition = "2024"
+
+[lib]
+name = "sprint"
+path = "src/lib.rs"
+
+[[bin]]
+name = "sprint"
+path = "src/main.rs"
+
+[[bin]]
+name = "sprint-lsp"
+path = "src/bin/sprint-lsp.rs"

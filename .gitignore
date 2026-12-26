@@ -1,0 +1,7 @@
+/target/
+*.dSYM/
+__pycache__/
+
+# Local executable and agent coordination notes
+/B
+/SHARED.md
